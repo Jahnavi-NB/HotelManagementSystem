@@ -1,0 +1,45 @@
+<div class="container py-4">
+
+  @if (guest) {
+
+    <div class="card shadow">
+
+      <div class="card-header bg-dark text-warning">
+        <h3 class="mb-0">Guest Details</h3>
+      </div>
+
+      <div class="card-body">
+
+        <p>
+          <strong>Guest ID:</strong>
+          {{ guest.guestId }}
+        </p>
+
+        <p>
+          <strong>Name:</strong>
+          {{ guest.name }}
+        </p>
+
+        <p>
+          <strong>Email:</strong>
+          {{ guest.email }}
+        </p>
+
+        <p>
+          <strong>Phone:</strong>
+          {{ guest.phone }}
+        </p>
+
+        <a
+          class="btn btn-warning"
+          routerLink="/guests">
+          Back to Guests
+        </a>
+
+      </div>
+
+    </div>
+
+  }
+
+</div>
